@@ -1,0 +1,4 @@
+VaccineApiGateway\Config\CorsConfig.class
+VaccineApiGateway\Security\JwtUtils.class
+VaccineApiGateway\Security\JwtAuthenticationFilter.class
+VaccineApiGateway\VaccineApiGatewayApplication.class
