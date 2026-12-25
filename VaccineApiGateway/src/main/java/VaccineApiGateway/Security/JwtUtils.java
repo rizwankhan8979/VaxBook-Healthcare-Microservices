@@ -15,7 +15,7 @@ import java.util.List;
 public class JwtUtils {
 
     // Same Secret Key used in userService for Token Signing & Verification
-    @Value("${jwt.secret:404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970}")
+    @Value("${jwt.secret}")
     private String secretKey;
 
     // Validate Token Signature & Expiration Date
