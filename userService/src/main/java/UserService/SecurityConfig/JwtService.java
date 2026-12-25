@@ -18,7 +18,7 @@ import java.util.List;
 @Service
 public class JwtService {
 
-    @Value("${jwt.secret:404E635266556A586E3272357538782F413F4428472B4B6250645367566B5970}")
+    @Value("${jwt.secret}")
     private String secretKey;
 
     @Value("${jwt.expiration-ms:86400000}")
@@ -57,7 +57,6 @@ public class JwtService {
     public Date extractExpiration(String token) {
 
         Claims claims = extractAllClaims(token);
-
         return claims.getExpiration();
     }
 
@@ -74,7 +73,6 @@ public class JwtService {
     private boolean isTokenExpired(String token) {
 
         Claims claims = extractAllClaims(token);
-
         return claims.getExpiration().before(new Date());
     }
 
